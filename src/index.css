@@ -1,0 +1,42 @@
+@import "tailwindcss";
+
+@layer utilities {
+  /* Custom Scrollbars */
+  .custom-scrollbar::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+  .custom-scrollbar::-webkit-scrollbar-track {
+    background: transparent;
+  }
+  .custom-scrollbar::-webkit-scrollbar-thumb {
+    background: rgba(148, 163, 184, 0.4);
+    border-radius: 9999px;
+  }
+  .custom-scrollbar::-webkit-scrollbar-thumb:hover {
+    background: rgba(100, 116, 139, 0.8);
+  }
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #f8fafc; /* slate-50 */
+  color: #1e293b; /* slate-800 */
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+html.dark-theme {
+  filter: invert(0.92) hue-rotate(180deg);
+  background-color: #f8fafc; /* Keep base consistent for invert */
+}
+
+html.dark-theme img,
+html.dark-theme svg.lucide,
+html.dark-theme .no-invert {
+  /* We might want to invert back images or colored icons, but hue-rotate(180deg) generally keeps colors okay.
+     If we invert back, we do filter: invert(1) hue-rotate(180deg) again. */
+}
+
+/* For performance, we can just rely on the html filter */

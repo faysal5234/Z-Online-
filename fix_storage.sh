@@ -1,0 +1,1 @@
+sed -i 's/localStorage.setItem(LOCAL_USERS_KEY, JSON.stringify(users));/try { localStorage.setItem(LOCAL_USERS_KEY, JSON.stringify(users)); } catch (e) { alert("Storage quota exceeded! Please clear some data or do not upload large files."); console.error("Storage error", e); }/g' src/context/ISPContext.tsx

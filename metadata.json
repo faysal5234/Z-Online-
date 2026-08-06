@@ -1,0 +1,6 @@
+{
+  "name": "zonlinebd1",
+  "description": "Enterprise-grade ISP billing, MikroTik RADIUS user management, POS collection, live traffic monitor, and NOC network latency dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
